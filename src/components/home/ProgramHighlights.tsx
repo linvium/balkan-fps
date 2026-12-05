@@ -71,7 +71,7 @@ const workHighlights: WorkCard[] = [
   {
     tag: "Day 4",
     title: "Technical Tour",
-    body: "Visits to leading fruit-growing operations and the Experimental–Educational Centre of the Faculty of Agriculture.",
+    body: "Visits to leading fruit-growing and grape-growing operations and the Experimental–Educational Centre of the Faculty of Agriculture.",
     icon: Tractor,
   },
 ];
