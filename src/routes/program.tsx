@@ -20,6 +20,8 @@ import imgJasminka from "@/assets/speakers/jasminka-milivojevic.png";
 import imgMathewWhiting from "@/assets/speakers/mathew-whiting.png";
 import imgFlorinStanica from "@/assets/speakers/florin-stanica.png";
 import imgTomKon from "@/assets/speakers/tom-kon.png";
+import imgPaoloSivilotti from "@/assets/speakers/paolo-sivilotti.jpg";
+import imgMarioPezzotti from "@/assets/speakers/mario-pezzotti.jpg";
 import imgJuanPabloZoffoli from "@/assets/cherry-plus/juan-pablo-zoffoli.png";
 
 export const Route = createFileRoute("/program")({
@@ -29,7 +31,7 @@ export const Route = createFileRoute("/program")({
       {
         name: "description",
         content:
-          "Symposium programme and scientific sessions: agenda by day at the University of Banja Luka, plenary and invited lecturers, and four thematic sessions.",
+          "Symposium programme and scientific sessions: agenda by day at the University of Banja Luka, plenary and invited lecturers, and four thematic sessions in fruit science and viticulture.",
       },
       { property: "og:title", content: "Programme — Balkan FPS 2027" },
       {
@@ -80,7 +82,7 @@ const days: Day[] = [
       },
       {
         time: "12:30 – 16:30",
-        title: "Session 2 — Fruit physiology",
+        title: "Session 2 — Fruit & grapevine physiology",
         desc: "KNS, oral and poster presentations",
       },
       {
@@ -99,12 +101,12 @@ const days: Day[] = [
     slots: [
       {
         time: "09:00 – 12:30",
-        title: "Session 3 — Orchard management",
+        title: "Session 3 — Orchard & vineyard management",
         desc: "KNS, oral and poster presentations",
       },
       {
         time: "12:30 – 16:30",
-        title: "Session 4 — Fruit quality",
+        title: "Session 4 — Fruit & grape quality",
         desc: "KNS, oral and poster presentations",
       },
       {
@@ -172,7 +174,7 @@ type IntroSpeaker = {
   image?: string;
 };
 
-/** Order: Matthew, Juan Pablo, Jasminka, Florin, Tom */
+/** Order: Matthew, Juan Pablo, Jasminka, Florin, Tom, Paolo, Mario (4 + 3 rows on desktop) */
 const introSpeakers: IntroSpeaker[] = [
   {
     name: "Matthew Whiting",
@@ -200,6 +202,17 @@ const introSpeakers: IntroSpeaker[] = [
     affiliation: "North Carolina State University, USA",
     image: imgTomKon,
   },
+  {
+    name: "Paolo Sivilotti",
+    affiliation:
+      "Department of Agricultural, Food, Environmental and Animal Sciences, University of Udine, Italy",
+    image: imgPaoloSivilotti,
+  },
+  {
+    name: "Mario Pezzotti",
+    affiliation: "Department of Biotechnology, University of Verona, Italy",
+    image: imgMarioPezzotti,
+  },
 ];
 
 const subnavItems: { id: string; label: string; Icon: LucideIcon; pillClass: string }[] = [
@@ -224,7 +237,7 @@ const sessions = [
     n: "01",
     icon: Sprout,
     title: "Genetic resources, breeding and biotechnology",
-    body: "This session welcomes contributions on fruit genetic resources, breeding strategies, and the application of advanced biotechnological and molecular tools in fruit science. Special emphasis is placed on the characterization, conservation, and utilization of germplasm, as well as the development of climate-resilient cultivars through modern genomic tools, phenotyping platforms, and innovative breeding approaches.",
+    body: "This session welcomes contributions on fruit and grapevine genetic resources, breeding strategies, and the application of advanced biotechnological and molecular tools in fruit science and viticulture. Special emphasis is placed on the characterization, conservation, and utilization of germplasm, as well as the development of climate-resilient cultivars through modern genomic tools, phenotyping platforms, and innovative breeding approaches.",
     keywords:
       "germplasm, breeding, genetic diversity, molecular markers, genomics, phenotyping, biotechnology, climate resilience",
     stripeClass: "bg-gradient-to-b from-emerald-600 via-emerald-500/70 to-emerald-400/30",
@@ -234,8 +247,8 @@ const sessions = [
   {
     n: "02",
     icon: Activity,
-    title: "Fruit physiology and production systems",
-    body: "This session focuses on plant physiological processes and their interaction with training systems, canopy architecture, and productivity in modern fruit growing. Contributions addressing innovative production approaches, precision horticulture, sensor-based monitoring, digital technologies, and strategies for improving resource-use efficiency and adaptation to climate change are particularly encouraged.",
+    title: "Fruit and grapevine physiology and production systems",
+    body: "This session focuses on plant physiological processes and their interaction with training systems, canopy architecture, and productivity in modern fruit growing and viticulture. Contributions addressing innovative production approaches, precision horticulture and viticulture, sensor-based monitoring, digital technologies, and strategies for improving resource-use efficiency and adaptation to climate change are particularly encouraged.",
     keywords:
       "physiology, light interception, canopy architecture, training systems, productivity, precision horticulture, sensors, digital tools, resource efficiency, climate adaptation",
     stripeClass: "bg-gradient-to-b from-sky-600 via-sky-500/70 to-sky-400/30",
@@ -245,10 +258,10 @@ const sessions = [
   {
     n: "03",
     icon: Tractor,
-    title: "Orchard management and sustainable practices",
-    body: "This session covers modern orchard management practices, including pruning, nutrition, irrigation, crop load regulation, and integrated plant protection, with emphasis on sustainable and technology-driven solutions. Particular attention is given to integrated pest management (IPM), biological control, reduced pesticide use, resistance management, and environmentally friendly approaches. Topics may also include mechanization, digital agriculture, decision support systems, and integrated management strategies aimed at improving efficiency, reducing inputs, and enhancing overall orchard performance.",
+    title: "Orchard and vineyard management and sustainable practices",
+    body: "This session covers modern orchard and vineyard management practices, including pruning, nutrition, irrigation, crop load regulation, and integrated plant protection, with emphasis on sustainable and technology-driven solutions. Particular attention is given to integrated pest management (IPM), biological control, reduced pesticide use, resistance management, and environmentally friendly approaches. Topics may also include mechanization, digital agriculture, decision support systems, and integrated management strategies aimed at improving efficiency, reducing inputs, and enhancing overall orchard and vineyard performance.",
     keywords:
-      "pruning, nutrition, irrigation, crop load, plant protection, pest and disease management, IPM, biological control, reduced pesticides, resistance management, orchard systems, mechanization, digital agriculture, decision support systems, sustainable practices",
+      "pruning, nutrition, irrigation, crop load, plant protection, pest and disease management, IPM, biological control, reduced pesticides, resistance management, orchard and vineyard systems, mechanization, digital agriculture, decision support systems, sustainable practices",
     stripeClass: "bg-gradient-to-b from-amber-600 via-amber-500/70 to-amber-400/30",
     cardBorderClass: "border-amber-500/40",
     iconBg: "bg-amber-500/15 text-amber-900 dark:text-amber-100",
@@ -256,10 +269,10 @@ const sessions = [
   {
     n: "04",
     icon: Apple,
-    title: "Fruit quality, postharvest and innovation",
-    body: "This session includes research on fruit quality, postharvest handling and storage, and processing, as well as the evaluation of nutritional and functional properties. In addition, contributions addressing economic aspects, value chains, market-oriented production, and innovative technologies in fruit production and commercialization are encouraged, including digitalization and new business models in the fruit sector.",
+    title: "Fruit and grape quality, postharvest and innovation",
+    body: "This session includes research on fruit and grape quality, postharvest handling and storage, and processing, as well as the evaluation of nutritional and functional properties. In addition, contributions addressing grape composition and its relationship to wine quality, economic aspects, value chains, market-oriented production, and innovative technologies in fruit and grape production and commercialization are encouraged, including digitalization and new business models in the fruit and grape sectors.",
     keywords:
-      "fruit quality, postharvest, storage, processing, bioactive compounds, food science, economics, value chain, digital agriculture, innovation",
+      "fruit quality, grape quality, grape composition, wine quality, postharvest, storage, processing, bioactive compounds, food science, economics, value chain, digital agriculture, innovation",
     stripeClass: "bg-gradient-to-b from-rose-600 via-rose-500/70 to-rose-400/30",
     cardBorderClass: "border-rose-500/35",
     iconBg: "bg-rose-500/15 text-rose-900 dark:text-rose-100",
@@ -350,7 +363,7 @@ function ProgramPage() {
               </div>
             </motion.article>
 
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            <div className="mt-12 flex flex-wrap justify-center gap-6">
               {introSpeakers.map((k, i) => (
                 <motion.article
                   key={k.name}
@@ -358,7 +371,7 @@ function ProgramPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-30px" }}
                   transition={{ duration: 0.4, delay: i * 0.05 }}
-                  className="flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-soft transition hover:shadow-elevated"
+                  className="flex w-full flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-soft transition hover:shadow-elevated sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)]"
                 >
                   <div className="relative aspect-[4/5] w-full overflow-hidden bg-muted">
                     {k.image ? (

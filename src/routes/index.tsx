@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "VI Balkan Symposium on Fruit Production Systems — Banja Luka, 31 Aug–3 Sep 2027. Science, growers, and industry in the heart of the Balkans.",
+          "VI Balkan Symposium on Fruit Production Systems — Banja Luka, 31 Aug–3 Sep 2027. Fruit science and viticulture: science, growers, and industry in the heart of the Balkans.",
       },
       { property: "og:title", content: "VI Balkan Symposium on Fruit Production Systems" },
       {
@@ -98,6 +98,10 @@ function HomePage() {
                 Where science, growers, and industry come together in the heart of the Balkans to
                 shape the future of sustainable fruit production.
               </p>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-primary-foreground/90 md:text-base">
+                In response to growing interest and scientific collaboration, the symposium will
+                also welcome contributions in viticulture.
+              </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Link to="/registration" className={btnRegistration}>
@@ -125,27 +129,30 @@ function HomePage() {
               Welcome
             </p>
             <h2 className="mt-3 font-display text-2xl leading-tight text-foreground md:text-3xl lg:text-4xl">
-              A meeting point of fruit science, innovation, and the spirit of the Balkans.
+              A meeting point of fruit and grapevine science, innovation, and the spirit of the
+              Balkans.
             </h2>
             <div className="mt-8 space-y-5 text-left text-sm leading-relaxed text-foreground/85 hyphens-auto md:text-justify md:text-base md:leading-relaxed">
               <p>
                 The VI Balkan Symposium on Fruit Production Systems is the region’s leading
-                scientific conference dedicated to advancing modern fruit production. Over four
-                days, researchers, professionals, and growers from around the world will come
-                together to exchange knowledge on genetics, physiology, orchard management, and
-                fruit quality.
+                scientific conference dedicated to advancing modern fruit production and
+                viticulture. Over four days, researchers, professionals, and growers from around the
+                world will come together to exchange knowledge on genetics, breeding, physiology,
+                orchard and vineyard management, sustainability, and fruit and grape quality.
               </p>
               <p>
                 Through four core scientific sessions and plenary lectures by distinguished
                 international experts, the symposium creates a dynamic platform for dialogue,
-                collaboration, and the exchange of ideas.
+                interdisciplinary collaboration, and the exchange of ideas across fruit science and
+                viticulture.
               </p>
               <p>
                 Beyond the scientific programme, the event offers a welcoming environment for
                 networking and connection, enriched by carefully designed activities that reflect
                 the region’s tradition and hospitality. Participants will have the opportunity to
-                experience local flavours, informal gatherings, and technical visits to leading
-                fruit-growing operations in Republika Srpska.
+                experience local flavours, discover the rich fruit-growing and viticultural heritage
+                of the Balkans, enjoy informal gatherings, and take part in technical visits to
+                leading fruit-growing operations in Republika Srpska.
               </p>
             </div>
           </div>

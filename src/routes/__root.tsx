@@ -37,7 +37,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "VI Balkan Symposium on Fruit Production Systems, 31 August – 3 September 2027, Banja Luka. Under the auspices of ISHS – Division Temperate Tree Fruits.",
+          "VI Balkan Symposium on Fruit Production Systems, 31 August – 3 September 2027, Banja Luka, with contributions in fruit science and viticulture. Under the auspices of ISHS – Division Temperate Tree Fruits.",
       },
       { name: "author", content: "University of Banja Luka, Faculty of Agriculture" },
       { property: "og:type", content: "website" },

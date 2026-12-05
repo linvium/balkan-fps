@@ -52,19 +52,19 @@ const workHighlights: WorkCard[] = [
   },
   {
     tag: "Day 2",
-    title: "Session II: Fruit Physiology and Production Systems",
+    title: "Session II: Fruit and Grapevine Physiology and Production Systems",
     body: "Plant performance, canopy architecture and production approaches.",
     icon: Activity,
   },
   {
     tag: "Day 3",
-    title: "Session III: Orchard Management and Sustainable Practices",
+    title: "Session III: Orchard and Vineyard Management and Sustainable Practices",
     body: "Crop management, plant protection and sustainable solutions.",
     icon: Leaf,
   },
   {
     tag: "Day 3",
-    title: "Session IV: Fruit Quality, Postharvest and Innovation",
+    title: "Session IV: Fruit and Grape Quality, Postharvest and Innovation",
     body: "Quality, storage, processing and value-oriented approaches.",
     icon: Apple,
   },

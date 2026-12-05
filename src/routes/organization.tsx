@@ -138,6 +138,19 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
         name: "Ivan Ostojić",
         affiliation: "University of Mostar, Faculty of Agriculture and Food Technology",
       },
+      {
+        name: "Semira Sefo",
+        affiliation: "University “Džemal Bijedić” of Mostar, Bosnia and Herzegovina",
+      },
+      { name: "Ana Sabljo", affiliation: "University of Mostar, Bosnia and Herzegovina" },
+      {
+        name: "Tatjana Jovanović-Cvetković",
+        affiliation: "University of Banja Luka, Bosnia and Herzegovina",
+      },
+      {
+        name: "Tijana Banjanin",
+        affiliation: "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina",
+      },
     ],
   },
   {
@@ -150,6 +163,19 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
       {
         name: "Marieta Nesheva",
         affiliation: "Fruit Growing Institute, Plovdiv, Agricultural Academy",
+      },
+      {
+        name: "Tatyana Yoncheva",
+        affiliation:
+          "Institute of Viticulture and Enology – Pleven, Agricultural Academy, Bulgaria",
+      },
+      {
+        name: "Simeon Krumov",
+        affiliation: "Institute of Agriculture – Kyustendil, Agricultural Academy, Bulgaria",
+      },
+      {
+        name: "Dimitar Robertov Dimitrov",
+        affiliation: "Institute of Viticulture and Enology, Pleven, Bulgaria",
       },
     ],
   },
@@ -182,6 +208,19 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
         affiliation: "University of Zagreb Faculty of Agriculture",
       },
       { name: "Iva Prgomet Rodrigues", affiliation: "Skink d.o.o., Rovinj" },
+      { name: "Edi Maletić", affiliation: "Faculty of Agriculture, University of Zagreb, Croatia" },
+      {
+        name: "Jasminka Karoglan Kontić",
+        affiliation: "Faculty of Agriculture, University of Zagreb, Croatia",
+      },
+      {
+        name: "Darko Preiner",
+        affiliation: "Faculty of Agriculture, University of Zagreb, Croatia",
+      },
+      {
+        name: "Goran Zdunić",
+        affiliation: "Institute for Adriatic Crops and Karst Reclamation, Split, Croatia",
+      },
     ],
   },
   {
@@ -253,6 +292,9 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
         affiliation: "University of Bologna Department of Agricultural and Food Sciences",
       },
       { name: "Bruno Mezzetti", affiliation: "Polytechnic University of Marche" },
+      { name: "Paolo Sivilotti", affiliation: "University of Udine, Italy" },
+      { name: "Mirko Sodoni", affiliation: "University of Udine, Italy" },
+      { name: "Mario Pezzotti", affiliation: "University of Verona, Italy" },
     ],
   },
   {
@@ -266,6 +308,7 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
         name: "Biljana Lazović",
         affiliation: "University of Montenegro, Biotechnical Faculty Podgorica",
       },
+      { name: "Vesna Maraš", affiliation: "University of Donja Gorica, Montenegro" },
     ],
   },
   {
@@ -288,6 +331,16 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
       {
         name: "Viktor Gjamovski",
         affiliation: "Ss. Cyril and Methodius University in Skopje, Institute of Agriculture",
+      },
+      {
+        name: "Dushko Nedelkovski",
+        affiliation:
+          "Institute of Agriculture Skopje s.s. Cyril and Methodius University, North Macedonia",
+      },
+      {
+        name: "Klime Beleski",
+        affiliation:
+          "Institute of Agriculture Skopje s.s. Cyril and Methodius University, North Macedonia",
       },
     ],
   },
@@ -324,6 +377,16 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
         name: "Ana Butcaru",
         affiliation: "University of Agronomic Sciences and Veterinary Medicine of Bucharest",
       },
+      {
+        name: "Marinela Stroe",
+        affiliation:
+          "University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania",
+      },
+      {
+        name: "Mihaela Bucur",
+        affiliation:
+          "University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania",
+      },
     ],
   },
   {
@@ -359,6 +422,38 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
       },
       { name: "Nenad Magazin", affiliation: "University of Novi Sad, Faculty of Agriculture" },
       { name: "Biserka Milić", affiliation: "University of Novi Sad, Faculty of Agriculture" },
+      {
+        name: "Slavica Todić",
+        affiliation: "Faculty of Agriculture, University of Belgrade, Serbia",
+      },
+      {
+        name: "Saša Matijašević",
+        affiliation: "Faculty of Agriculture, University of Belgrade, Serbia",
+      },
+      {
+        name: "Zoran Bešlić",
+        affiliation: "Faculty of Agriculture, University of Belgrade, Serbia",
+      },
+      {
+        name: "Zoran Pržić",
+        affiliation: "Faculty of Agriculture, University of Belgrade, Serbia",
+      },
+      {
+        name: "Zorica Ranković-Vasić",
+        affiliation: "Faculty of Agriculture, University of Belgrade, Serbia",
+      },
+      {
+        name: "Mirjam Vujadinović-Mandić",
+        affiliation: "Faculty of Agriculture, University of Belgrade, Serbia",
+      },
+      {
+        name: "Dragoslav Ivanišević",
+        affiliation: "Faculty of Agriculture, University of Novi Sad, Serbia",
+      },
+      {
+        name: "Mladen Kalajdžić",
+        affiliation: "Faculty of Agriculture, University of Novi Sad, Serbia",
+      },
     ],
   },
   {
@@ -371,6 +466,29 @@ const scientific: { country: string; members: ScientificMember[] }[] = [
       {
         name: "Veberič Robert",
         affiliation: "University of Ljubljana, Biotechnical Faculty, Department of Agronomy",
+      },
+      {
+        name: "Nataša Štajner",
+        affiliation: "Biotechnical Faculty, University of Ljubljana, Slovenia",
+      },
+      {
+        name: "Jernej Jakše",
+        affiliation: "Biotechnical Faculty, University of Ljubljana, Slovenia",
+      },
+      {
+        name: "Denis Rusjan",
+        affiliation: "Biotechnical Faculty, University of Ljubljana, Slovenia",
+      },
+      { name: "Klemen Lisjak", affiliation: "Agricultural Institute of Slovenia" },
+    ],
+  },
+  {
+    country: "Spain",
+    members: [
+      {
+        name: "Gregorio Muñoz",
+        affiliation:
+          "Madrid Institute for Rural, Agricultural and Food Research and Development (IMIDRA), Spain",
       },
     ],
   },

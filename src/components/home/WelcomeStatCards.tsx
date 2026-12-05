@@ -29,7 +29,7 @@ const STATS: (CountStat | TextStat)[] = [
     subtitle: "Dedicated pre-conference programme",
   },
   { kind: "count", target: 4, suffix: "", label: "focused scientific sessions" },
-  { kind: "count", target: 5, suffix: "+", label: "invited keynote speakers" },
+  { kind: "count", target: 7, suffix: "+", label: "invited keynote speakers" },
   {
     kind: "text",
     title: "Curated social programme",
